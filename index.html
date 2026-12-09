@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en" data-theme="obsidian">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="color-scheme" content="dark" />
+    <script>
+      try {
+        var saved = localStorage.getItem("obsidian-motion-preset");
+        if (saved === "obsidian" || saved === "quantum" || saved === "atelier") {
+          document.documentElement.dataset.theme = saved;
+          var meta = document.querySelector('meta[name="color-scheme"]');
+          if (meta) meta.setAttribute("content", saved === "atelier" ? "light" : "dark");
+        }
+      } catch (_err) {
+        /* Storage blocked; default obsidian theme remains active. */
+      }
+    </script>
+    <title>Obsidian Motion | Production AI and SaaS Video Hero Kit</title>
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <meta
+      name="description"
+      content="Production React 19, TypeScript, and Framer landing template with seamless 1080p hero video loops, automatic viewport pause, and three live theme presets."
+    />
+    <link
+      rel="preload"
+      href="./fonts/plus-jakarta-sans-var.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link
+      rel="preload"
+      href="./fonts/jetbrains-mono-var.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link rel="stylesheet" href="./fonts/fonts.css" />
+    <link
+      rel="preload"
+      href="./media/01-obsidian-glass-caustics-poster.webp"
+      as="image"
+      type="image/webp"
+      fetchpriority="high"
+    />
+    <script type="module" crossorigin src="./assets/index-BPNaz2Kd.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-HGL35Nhj.css">
+  </head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>
